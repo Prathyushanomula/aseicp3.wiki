@@ -1,5 +1,7 @@
 Welcome to the aseicp3 wiki
 
+Account in Edamam and Watson API's to generate a key which is used in the code
+
 ![](https://github.com/Prathyushanomula/aseicp3/blob/master/Screenshot%20(40).png)
 
 ![](https://github.com/Prathyushanomula/aseicp3/blob/master/Screenshot%20(42).png)
